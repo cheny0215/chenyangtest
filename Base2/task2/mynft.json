@@ -1,0 +1,15 @@
+{
+    "name": "My First NFT",
+    "description": "This is my first NFT created for the course assignment",
+    "image": "ipfs://bafkreihiunutpjfamqbsco2wjqedqai4yoyinnn3qbge7bloac3uintmda",
+    "attributes": [
+      {
+        "trait_type": "Creation Date",
+        "value": "2024"
+      },
+      {
+        "trait_type": "Type",
+        "value": "Learning Project"
+      }
+    ]
+  }
